@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital@1&display=swap');
+
+#b {
+background: #A9A9A9;
+color: #ffffff;
+display: block;
+font: bold 13px sans-serif;
+padding: 10px 25px;
+text-aligin: center;
+text-decoration: none;
+}
+
+button {
+background: #778899;
+}
+
+.forms {
+margin-left: 35%;
+width: 500px;
+height: 130px;
+}
+
+label {
+float: left;	
+width: 200px;
+}
+
+input{
+float: center;
+}
+
+p {
+font-family: "Jost", sans-serif;
+}
+
+h3 {
+margin: auto;
+font-family: "Jost", sans-serif;
+font-style: italic;
+}
+
+h2 {
+margin: auto;
+font-family: "Jost", sans-serif;
+font-style: normal;
+}
+
+div {
+margin-top: 2px;
+text-align: center;
+}
+
+#container {
+width: auto;
+}
+
+#header {
+background: #A9A9A9;
+height: 100px;
+}
+
+#navigation {
+background: #afdeff;
+height: 0px;
+}
+
+#content {
+background: #A9A9A9;
+float: center;
+width: 100%;
+height: 600px;
+}
+
+#clear {
+clear: both;
+}
+#footer {
+margin-top: 4px;
+background: #778899;
+height: 150px;
+}
+
+img {
+background: #9FD5FC;
+	float: right;
+width: 25%;
+height: 250px;
+}
+
+
+ul, li{
+padding: 0;
+margin: 0;
+}
+ul {
+list-style: none;
+width: 100%;
+}
+li {
+float: center;
+width: auto;
+}
+a {
+background: #FF0000;
+color: #ffffff;
+display: block;
+font: bold 13px sans-serif;
+padding: 10px 25px;
+text-aligin: center;
+text-decoration: none;
+}
+il:hover a {
+background: #000000;
+}
